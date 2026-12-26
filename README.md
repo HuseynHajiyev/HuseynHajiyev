@@ -20,7 +20,6 @@ What draws me to payments is that a simple customer question — **“Did my pay
 I studied Business Management at Bayes Business School and earned an MSc in IT Management for Business at the University of Exeter. I wanted to build the software I was helping define, so I trained in web development at Le Wagon. Two of my earlier projects:
 
 - [**Participle+**](https://participle-plus.vercel.app/) — An e-commerce application I built with React. [Source code](https://github.com/HuseynHajiyev/ProfileCommerce)
-- [**Kanaku**](https://github.com/HuseynHajiyev/kanaku) — A tour guide app I built with three teammates using Ruby on Rails.
 
 ## Tech stack
 
